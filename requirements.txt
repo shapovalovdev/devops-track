@@ -1,0 +1,19 @@
+# Pinned exactly. The site must still build in February without anyone
+# touching it, and mkdocs-material's search internals are what the Russian
+# search behaviour depends on — an unpinned minor bump can break it silently.
+# On upgrade: bump here, run ./site/build.sh && python3 site/test_search.py
+# locally before pushing, and read the search comment in mkdocs.yml first.
+mkdocs==1.6.1
+mkdocs-material==9.7.7
+# The four renderers below decide the page bytes, so they are pinned on the
+# same contract: test_live.py compares the live site to a local build
+# byte-for-byte, and an unpinned renderer floats to whatever PyPI shipped
+# that morning. Observed 2026-12-16: the runner resolved pymdown-extensions
+# 14.0 / pygments 2.21.0 while the verified laptop build ran 11.0.1 / 2.20.0,
+# and the two escape quotes inside code fences differently — every deploy
+# then "failed" test_live on pages that had deployed perfectly. Bump these
+# only together with the two above, after a local build + test_search pass.
+markdown==3.10.3
+pymdown-extensions==11.0.1
+pygments==2.20.0
+mkdocs-material-extensions==1.3.1

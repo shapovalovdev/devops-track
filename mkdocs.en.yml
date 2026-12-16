@@ -1,0 +1,224 @@
+site_name: DevOps Track
+site_description: Sprint Materials — from Support to DevOps/SRE
+site_url: https://shapovalovdev.github.io/devops-track/en/
+
+site_author: ""
+copyright: ""
+
+docs_dir: docs-en
+site_dir: _build/en
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  font: false
+  features:
+    - navigation.instant
+    - navigation.top
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue grey
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue grey
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+extra:
+  alternate:
+    - name: Русский
+      link: /devops-track/
+      lang: ru
+    - name: English
+      link: /devops-track/en/
+      lang: en
+
+plugins:
+  - search:
+      lang:
+        - en
+        - ru
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - 🏠 Dashboard: index.md
+  - 🔴 Current (Pack 03):
+      - Sprint Hub: pack-03/index.md
+      - Tasks: pack-03/tasks.md
+      - Checklist: pack-03/checklist.md
+      - Fundamentals & Why: pack-03/fundamentals.md
+      - Theory: pack-03/theory.md
+      - Self-Check Rubric: pack-03/rubric.md
+      - Interview Questions: pack-03/questions.md
+      - Study Materials: pack-03/materials.md
+      - Question Bank: pack-03/bank.md
+  - 🟢 Archive (Pack 02):
+      - Sprint Hub: pack-02/index.md
+      - Tasks: pack-02/tasks.md
+      - Checklist: pack-02/checklist.md
+      - Fundamentals & Why: pack-02/fundamentals.md
+      - Theory: pack-02/theory.md
+      - Self-Check Rubric: pack-02/rubric.md
+      - Interview Questions: pack-02/questions.md
+      - Study Materials: pack-02/materials.md
+      - Question Bank: pack-02/bank.md
+  - 🟢 Archive (Pack 01):
+      - Sprint Hub: pack-01/index.md
+      - Tasks: pack-01/tasks.md
+      - Checklist: pack-01/checklist.md
+      - Fundamentals & Why: pack-01/fundamentals.md
+      - Theory: pack-01/theory.md
+      - Self-Check Rubric: pack-01/rubric.md
+      - Interview Questions: pack-01/questions.md
+      - Study Materials: pack-01/materials.md
+      - Question Bank: pack-01/bank.md
+  - ⚪ January Plan (Pack 04):
+      - Sprint Hub: pack-04/index.md
+      - Tasks: pack-04/tasks.md
+      - Checklist: pack-04/checklist.md
+      - Fundamentals & Why: pack-04/fundamentals.md
+      - Theory: pack-04/theory.md
+      - Self-Check Rubric: pack-04/rubric.md
+      - Interview Questions: pack-04/questions.md
+      - Study Materials: pack-04/materials.md
+      - Question Bank: pack-04/bank.md
+  - ⚪ 2027 (Pack 05):
+      - Sprint Hub: pack-05/index.md
+      - Tasks: pack-05/tasks.md
+      - Checklist: pack-05/checklist.md
+      - Fundamentals & Why: pack-05/fundamentals.md
+      - Theory: pack-05/theory.md
+      - Self-Check Rubric: pack-05/rubric.md
+      - Interview Questions: pack-05/questions.md
+      - Study Materials: pack-05/materials.md
+      - Question Bank: pack-05/bank.md
+  - ⚪ 2027 (Pack 06):
+      - Sprint Hub: pack-06/index.md
+      - Tasks: pack-06/tasks.md
+      - Checklist: pack-06/checklist.md
+      - Fundamentals & Why: pack-06/fundamentals.md
+      - Theory: pack-06/theory.md
+      - Self-Check Rubric: pack-06/rubric.md
+      - Interview Questions: pack-06/questions.md
+      - Study Materials: pack-06/materials.md
+      - Question Bank: pack-06/bank.md
+  - ⚪ 2027 (Pack 07):
+      - Sprint Hub: pack-07/index.md
+      - Tasks: pack-07/tasks.md
+      - Checklist: pack-07/checklist.md
+      - Fundamentals & Why: pack-07/fundamentals.md
+      - Theory: pack-07/theory.md
+      - Self-Check Rubric: pack-07/rubric.md
+      - Interview Questions: pack-07/questions.md
+      - Study Materials: pack-07/materials.md
+      - Question Bank: pack-07/bank.md
+  - ⚪ 2027 (Pack 08):
+      - Sprint Hub: pack-08/index.md
+      - Tasks: pack-08/tasks.md
+      - Checklist: pack-08/checklist.md
+      - Fundamentals & Why: pack-08/fundamentals.md
+      - Theory: pack-08/theory.md
+      - Self-Check Rubric: pack-08/rubric.md
+      - Interview Questions: pack-08/questions.md
+      - Study Materials: pack-08/materials.md
+      - Question Bank: pack-08/bank.md
+  - ⚪ 2027 (Pack 09):
+      - Sprint Hub: pack-09/index.md
+      - Tasks: pack-09/tasks.md
+      - Checklist: pack-09/checklist.md
+      - Fundamentals & Why: pack-09/fundamentals.md
+      - Theory: pack-09/theory.md
+      - Self-Check Rubric: pack-09/rubric.md
+      - Interview Questions: pack-09/questions.md
+      - Study Materials: pack-09/materials.md
+      - Question Bank: pack-09/bank.md
+  - ⚪ 2027 (Pack 10):
+      - Sprint Hub: pack-10/index.md
+      - Tasks: pack-10/tasks.md
+      - Checklist: pack-10/checklist.md
+      - Fundamentals & Why: pack-10/fundamentals.md
+      - Theory: pack-10/theory.md
+      - Self-Check Rubric: pack-10/rubric.md
+      - Interview Questions: pack-10/questions.md
+      - Study Materials: pack-10/materials.md
+      - Question Bank: pack-10/bank.md
+  - ⚪ 2027 (Pack 11):
+      - Sprint Hub: pack-11/index.md
+      - Tasks: pack-11/tasks.md
+      - Checklist: pack-11/checklist.md
+      - Fundamentals & Why: pack-11/fundamentals.md
+      - Theory: pack-11/theory.md
+      - Self-Check Rubric: pack-11/rubric.md
+      - Interview Questions: pack-11/questions.md
+      - Study Materials: pack-11/materials.md
+      - Question Bank: pack-11/bank.md
+  - ⚪ 2027 (Pack 12):
+      - Sprint Hub: pack-12/index.md
+      - Tasks: pack-12/tasks.md
+      - Checklist: pack-12/checklist.md
+      - Fundamentals & Why: pack-12/fundamentals.md
+      - Theory: pack-12/theory.md
+      - Self-Check Rubric: pack-12/rubric.md
+      - Interview Questions: pack-12/questions.md
+      - Study Materials: pack-12/materials.md
+      - Question Bank: pack-12/bank.md
+  - ⚪ 2027 (Pack 13):
+      - Sprint Hub: pack-13/index.md
+      - Tasks: pack-13/tasks.md
+      - Checklist: pack-13/checklist.md
+      - Fundamentals & Why: pack-13/fundamentals.md
+      - Theory: pack-13/theory.md
+      - Self-Check Rubric: pack-13/rubric.md
+      - Interview Questions: pack-13/questions.md
+      - Study Materials: pack-13/materials.md
+      - Question Bank: pack-13/bank.md
+  - ⚪ 2027 (Pack 14):
+      - Sprint Hub: pack-14/index.md
+      - Tasks: pack-14/tasks.md
+      - Checklist: pack-14/checklist.md
+      - Fundamentals & Why: pack-14/fundamentals.md
+      - Theory: pack-14/theory.md
+      - Self-Check Rubric: pack-14/rubric.md
+      - Interview Questions: pack-14/questions.md
+      - Study Materials: pack-14/materials.md
+      - Question Bank: pack-14/bank.md
+  - 🗺️ Curriculum & Roadmap:
+      - Track Curriculum: curriculum.md
+      - Visual Roadmap: roadmap.html
+
+not_in_nav: |
+  roadmap.html

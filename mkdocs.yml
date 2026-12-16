@@ -1,0 +1,226 @@
+site_name: DevOps Track
+site_description: Материалы паков — от поддержки к DevOps/SRE
+site_url: https://shapovalovdev.github.io/devops-track/
+
+# Issue #20: unlisted, never linked, not indexed. This is not access control —
+# GitHub Pages serves to anyone with the URL — it only reduces discoverability.
+site_author: ""
+copyright: ""
+
+docs_dir: docs
+site_dir: _build
+
+theme:
+  name: material
+  custom_dir: overrides   # adds the noindex meta tag to every page — see overrides/main.html
+  language: ru
+  font: false          # no Google Fonts request; system stacks render Cyrillic fine
+  features:
+    - navigation.instant
+    - navigation.top
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue grey
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Тёмная тема
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue grey
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Светлая тема
+
+extra:
+  alternate:
+    - name: Русский
+      link: /devops-track/
+      lang: ru
+    - name: English
+      link: /devops-track/en/
+      lang: en
+
+plugins:
+  - search:
+      lang:
+        - ru
+        - en
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - 🏠 Дашборд: index.md
+  - 🔴 Текущий пак (Пак 03):
+      - Обзор спринта: pack-03/index.md
+      - Задачи: pack-03/tasks.md
+      - Чеклист: pack-03/checklist.md
+      - Почему всё так: pack-03/fundamentals.md
+      - Теория: pack-03/theory.md
+      - Самопроверка: pack-03/rubric.md
+      - Вопросы с собеседований: pack-03/questions.md
+      - Материалы: pack-03/materials.md
+      - Банк вопросов: pack-03/bank.md
+  - 🟢 Архив (Пак 02):
+      - Обзор спринта: pack-02/index.md
+      - Задачи: pack-02/tasks.md
+      - Чеклист: pack-02/checklist.md
+      - Почему всё так: pack-02/fundamentals.md
+      - Теория: pack-02/theory.md
+      - Самопроверка: pack-02/rubric.md
+      - Вопросы с собеседований: pack-02/questions.md
+      - Материалы: pack-02/materials.md
+      - Банк вопросов: pack-02/bank.md
+  - 🟢 Архив (Пак 01):
+      - Обзор спринта: pack-01/index.md
+      - Задачи: pack-01/tasks.md
+      - Чеклист: pack-01/checklist.md
+      - Почему всё так: pack-01/fundamentals.md
+      - Теория: pack-01/theory.md
+      - Самопроверка: pack-01/rubric.md
+      - Вопросы с собеседований: pack-01/questions.md
+      - Материалы: pack-01/materials.md
+      - Банк вопросов: pack-01/bank.md
+  - ⚪ План на январь (Пак 04):
+      - Обзор спринта: pack-04/index.md
+      - Задачи: pack-04/tasks.md
+      - Чеклист: pack-04/checklist.md
+      - Почему всё так: pack-04/fundamentals.md
+      - Теория: pack-04/theory.md
+      - Самопроверка: pack-04/rubric.md
+      - Вопросы с собеседований: pack-04/questions.md
+      - Материалы: pack-04/materials.md
+      - Банк вопросов: pack-04/bank.md
+  - ⚪ 2027 (Пак 05):
+      - Обзор спринта: pack-05/index.md
+      - Задачи: pack-05/tasks.md
+      - Чеклист: pack-05/checklist.md
+      - Почему всё так: pack-05/fundamentals.md
+      - Теория: pack-05/theory.md
+      - Самопроверка: pack-05/rubric.md
+      - Вопросы с собеседований: pack-05/questions.md
+      - Материалы: pack-05/materials.md
+      - Банк вопросов: pack-05/bank.md
+  - ⚪ 2027 (Пак 06):
+      - Обзор спринта: pack-06/index.md
+      - Задачи: pack-06/tasks.md
+      - Чеклист: pack-06/checklist.md
+      - Почему всё так: pack-06/fundamentals.md
+      - Теория: pack-06/theory.md
+      - Самопроверка: pack-06/rubric.md
+      - Вопросы с собеседований: pack-06/questions.md
+      - Материалы: pack-06/materials.md
+      - Банк вопросов: pack-06/bank.md
+  - ⚪ 2027 (Пак 07):
+      - Обзор спринта: pack-07/index.md
+      - Задачи: pack-07/tasks.md
+      - Чеклист: pack-07/checklist.md
+      - Почему всё так: pack-07/fundamentals.md
+      - Теория: pack-07/theory.md
+      - Самопроверка: pack-07/rubric.md
+      - Вопросы с собеседований: pack-07/questions.md
+      - Материалы: pack-07/materials.md
+      - Банк вопросов: pack-07/bank.md
+  - ⚪ 2027 (Пак 08):
+      - Обзор спринта: pack-08/index.md
+      - Задачи: pack-08/tasks.md
+      - Чеклист: pack-08/checklist.md
+      - Почему всё так: pack-08/fundamentals.md
+      - Теория: pack-08/theory.md
+      - Самопроверка: pack-08/rubric.md
+      - Вопросы с собеседований: pack-08/questions.md
+      - Материалы: pack-08/materials.md
+      - Банк вопросов: pack-08/bank.md
+  - ⚪ 2027 (Пак 09):
+      - Обзор спринта: pack-09/index.md
+      - Задачи: pack-09/tasks.md
+      - Чеклист: pack-09/checklist.md
+      - Почему всё так: pack-09/fundamentals.md
+      - Теория: pack-09/theory.md
+      - Самопроверка: pack-09/rubric.md
+      - Вопросы с собеседований: pack-09/questions.md
+      - Материалы: pack-09/materials.md
+      - Банк вопросов: pack-09/bank.md
+  - ⚪ 2027 (Пак 10):
+      - Обзор спринта: pack-10/index.md
+      - Задачи: pack-10/tasks.md
+      - Чеклист: pack-10/checklist.md
+      - Почему всё так: pack-10/fundamentals.md
+      - Теория: pack-10/theory.md
+      - Самопроверка: pack-10/rubric.md
+      - Вопросы с собеседований: pack-10/questions.md
+      - Материалы: pack-10/materials.md
+      - Банк вопросов: pack-10/bank.md
+  - ⚪ 2027 (Пак 11):
+      - Обзор спринта: pack-11/index.md
+      - Задачи: pack-11/tasks.md
+      - Чеклист: pack-11/checklist.md
+      - Почему всё так: pack-11/fundamentals.md
+      - Теория: pack-11/theory.md
+      - Самопроверка: pack-11/rubric.md
+      - Вопросы с собеседований: pack-11/questions.md
+      - Материалы: pack-11/materials.md
+      - Банк вопросов: pack-11/bank.md
+  - ⚪ 2027 (Пак 12):
+      - Обзор спринта: pack-12/index.md
+      - Задачи: pack-12/tasks.md
+      - Чеклист: pack-12/checklist.md
+      - Почему всё так: pack-12/fundamentals.md
+      - Теория: pack-12/theory.md
+      - Самопроверка: pack-12/rubric.md
+      - Вопросы с собеседований: pack-12/questions.md
+      - Материалы: pack-12/materials.md
+      - Банк вопросов: pack-12/bank.md
+  - ⚪ 2027 (Пак 13):
+      - Обзор спринта: pack-13/index.md
+      - Задачи: pack-13/tasks.md
+      - Чеклист: pack-13/checklist.md
+      - Почему всё так: pack-13/fundamentals.md
+      - Теория: pack-13/theory.md
+      - Самопроверка: pack-13/rubric.md
+      - Вопросы с собеседований: pack-13/questions.md
+      - Материалы: pack-13/materials.md
+      - Банк вопросов: pack-13/bank.md
+  - ⚪ 2027 (Пак 14):
+      - Обзор спринта: pack-14/index.md
+      - Задачи: pack-14/tasks.md
+      - Чеклист: pack-14/checklist.md
+      - Почему всё так: pack-14/fundamentals.md
+      - Теория: pack-14/theory.md
+      - Самопроверка: pack-14/rubric.md
+      - Вопросы с собеседований: pack-14/questions.md
+      - Материалы: pack-14/materials.md
+      - Банк вопросов: pack-14/bank.md
+  - 🗺️ Программа и карта:
+      - Программа трека: curriculum.md
+      - Карта полугода: roadmap.html
+
+not_in_nav: |
+  roadmap.html
